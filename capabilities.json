@@ -1,0 +1,12 @@
+{
+  "db": {
+    "rules": [
+      {"path": "goals", "read": "view", "write": "admin"},
+      {"path": "checkins", "read": "view", "write": "admin"},
+      {"path": "settings", "read": "view", "write": "admin"}
+    ]
+  },
+  "sample": {"images": true},
+  "dictation": {},
+  "user": {}
+}
