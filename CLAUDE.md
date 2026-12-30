@@ -8,7 +8,7 @@ They may not be technical: do the steps yourself, and keep explanations short.
 
 1. Get this repository's files if you don't have them (a plain `git clone` of the public address; no GitHub account needed). Publish `index.html` from disk as a new, private artifact titled "My 2027 goals", unchanged unless they ask for changes. Do not push anything to this repository.
 2. Declare the capabilities exactly as in `capabilities.json`. Without `db` nothing is saved to the account; without `sample` Claude can't read photos or suggest goals. If you have no tool that publishes artifacts, say so and point them to "No Claude Code?" in the README.
-3. Give them the link on a line of its own.
+3. Give them the link on a line of its own. Ask if they use an iPhone or Android, and give them the matching steps from "Put it on your phone" in the README.
 4. Set up the weekly check-in. Suggest Sunday evening, and ask which day, time and time zone suit them. Use the text in `<script id="task">` in `index.html`: its first paragraph says how to set it up, and the rest is the scheduled task's prompt. Put the artifact's slug in the prompt. The scheduled runs need tools that read and write the artifact's database. New sessions often lack them, so have the task come back to the current session unless you know a new one would have them. If you can't create scheduled tasks, say so: the check-in on the page works without one.
 5. Suggest one first thing to do: open the page and answer its first question.
 

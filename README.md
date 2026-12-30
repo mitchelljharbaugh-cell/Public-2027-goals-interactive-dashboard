@@ -17,9 +17,16 @@ You need a Claude account. Your copy is separate from everyone else's and privat
 Paste this into Claude Code (on the web at claude.ai/code, in the desktop app, or in a terminal):
 
 ```
-Set up my own copy of the 2027 goals dashboard at https://github.com/mitchelljharbaugh-cell/Public-2027-goals-interactive-dashboard
+Set up my own copy of the 2027 goals dashboard from https://github.com/mitchelljharbaugh-cell/Public-2027-goals-interactive-dashboard
 
-Download it, read its CLAUDE.md, and follow the setup steps there. Create it as a new private artifact in my account, then set up my weekly check-in.
+I may not be technical, so do the steps for me and keep it simple.
+
+1. Download that repository, read its CLAUDE.md, and follow the setup steps there.
+2. Create the dashboard as a new private artifact in my Claude account, with saving and photo reading turned on. Leave it empty so I can add my own goals.
+3. Give me the link on its own line.
+4. Ask if I use an iPhone or Android, then walk me through adding it to my phone's home screen, using the steps in the README.
+5. Ask which day, time and time zone I want for my weekly check-in, then set it up as a scheduled task.
+6. Finish by telling me the first thing to do.
 ```
 
 The first time you use Claude in the page, it asks for permission. Allow it.
