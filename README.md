@@ -7,6 +7,7 @@ A simple, colorful goals dashboard that runs as a Claude artifact. Set a few goa
   - **Vibes:** set the direction and go. List what feels important, if you want to, and check it off as you get there.
   - **SMART:** the page walks you through it: specific, measurable, achievable, relevant and time-bound, then sub-points to check off.
 - **Watch it fill.** Goals fill with liquid as you check things off, and the big 2027 fills with them. A Vibes goal with no list collects stars instead.
+- **Pick your one thing.** The goal that, if it happened, would get your other goals done or make them stop mattering. Tap **Edit** on it and check **This is my one thing** to pin it to the top in yellow.
 - **A new quote every day** from people who faced hard things, with where each one was said or written.
 - **A weekly check-in.** Claude messages you once a week and asks how it's going. Answer by voice or by typing, and it updates your page. You can also check in on the page itself.
 

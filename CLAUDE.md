@@ -19,6 +19,7 @@ Leave the database empty. The page helps them add goals.
 - `goals/<id>`: `title`, `kind` (`vibes`, `smart`), `why`, `what`, `how`, `by`, `target`, `now`, `unit`, `steps: [{t, done}]`, `stars: [dates]`, `came`, `next`, `nextDone`, `created`. A goal fills by its steps. A SMART goal with a `target` fills by number, or by the average of both if it also has steps. A Vibes goal with no steps collects `stars` and doesn't count toward the total until it's marked done (`came`).
 - `checkins/<the week's Monday>`: `week`, `text`, `win`, `changes`, `at`.
 - `settings/main`: `reminder: {day, time}`. It only changes what the page says; the scheduled task itself lives in the person's account.
+  `top`: the id of the one goal pinned in yellow at the top ("my one thing"), or empty. Set it from the goal's Edit window.
 
 ## When changing the page
 
